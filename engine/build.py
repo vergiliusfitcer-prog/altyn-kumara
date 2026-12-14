@@ -11,7 +11,7 @@ sp=importlib.util.spec_from_file_location('pages',f'{ROOT}/engine/pages.py');m=i
 pages,head,tail=m.pages,m.head,m.tail
 nav=[('index.html','n_home'),('menu.html','n_menu'),('about.html','n_about'),('gallery.html','n_gal'),('contacts.html','n_book')]
 mark='<svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="#d9a441" stroke-width="1.5"><path d="M6 10h20l-3 14a4 4 0 0 1-4 3h-6a4 4 0 0 1-4-3zM11 10c0-4 2-5 5-7 3 2 5 3 5 7"/></svg>'
-out=f'{ROOT}/dist';shutil.rmtree(out,ignore_errors=True);os.makedirs(out)
+out=f'{ROOT}/docs';shutil.rmtree(out,ignore_errors=True);os.makedirs(out)
 shutil.copytree(f'{ROOT}/css',f'{out}/css');shutil.copytree(f'{ROOT}/js',f'{out}/js')
 open(f'{out}/.nojekyll','w').close()
 def fill(html,d):
