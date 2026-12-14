@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vergiliusfitcer-prog.github.io/altyn-kumara/sitemap.xml

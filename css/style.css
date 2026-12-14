@@ -96,3 +96,6 @@ footer a:hover{color:var(--gold2)}
  .mbar a.f{background:var(--gold);color:#14120f}
 }
 @media(max-width:520px){.gal{columns:1}.hero{padding-bottom:6rem}}
+.lang a{color:var(--mute);font:600 .72rem var(--sans);padding:.4rem .6rem;letter-spacing:.06em}.lang a.on{background:var(--gold);color:#14120f}
+:lang(zh-Hans){--serif:'Noto Serif SC','Songti SC',serif;--sans:'PingFang SC','Microsoft YaHei',sans-serif}:lang(ko){--sans:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;--serif:'Noto Serif KR',serif}
+@media(max-width:900px){.lang{flex-wrap:wrap;max-width:210px}}
