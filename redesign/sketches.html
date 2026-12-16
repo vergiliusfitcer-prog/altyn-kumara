@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Алтын Кумара — наброски (на утверждение)</title>
+<style>
+:root{--ink:#1a1714;--paper:#f4efe6}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:#e9e5dc;color:var(--ink);padding:24px}
+h1{font:600 28px/1.2 Georgia,serif;margin-bottom:6px}
+.lead{max-width:760px;color:#4b443b;margin-bottom:24px}
+.note{background:#fff7d6;border:1px solid #e3d38a;padding:12px 16px;border-radius:8px;max-width:760px;margin-bottom:28px;font-size:14px}
+section.opt{margin-bottom:56px}
+.opt>h2{font:600 22px Georgia,serif;margin-bottom:4px}
+.opt>p{max-width:760px;color:#4b443b;margin-bottom:14px;font-size:15px}
+.row{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
+.desk{flex:1 1 640px;min-width:300px;border-radius:10px;overflow:hidden;box-shadow:0 8px 30px #0003}
+.phone{flex:0 0 300px;border-radius:28px;overflow:hidden;box-shadow:0 8px 30px #0003;border:8px solid #111}
+.ph{background:repeating-linear-gradient(45deg,#0000 0 9px,#8884 9px 10px);border:1px dashed #8889;display:flex;align-items:center;justify-content:center;text-align:center;font:11px/1.3 ui-monospace,monospace;padding:8px;opacity:.9}
+.logo{display:inline-flex;align-items:center;justify-content:center;border:1px dashed currentColor;border-radius:50%;font:9px/1.1 ui-monospace,monospace;text-align:center;opacity:.8}
+.swatches{display:flex;gap:6px;margin:10px 0 18px}
+.swatches i{width:44px;height:44px;border-radius:6px;display:block;border:1px solid #0002}
+.sections{font-size:13px;color:#4b443b;max-width:760px;margin-top:14px}
+.sections b{color:var(--ink)}
+/* A: dark */
+.A{background:#14110e;color:#efe6d4}
+.A nav{display:flex;align-items:center;gap:22px;padding:14px 28px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.A nav .sp{flex:1}.A .btn{border:1px solid #c9a15a;color:#c9a15a;padding:9px 16px}
+.A .hero{display:grid;grid-template-columns:1.1fr 1fr;min-height:380px}
+.A .hero .tx{padding:44px 36px 36px 36px;display:flex;flex-direction:column;justify-content:center}
+.A .eye{color:#c9a15a;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.A h3{font:400 46px/1.02 Georgia,"Times New Roman",serif;margin-bottom:14px}
+.A h3 em{color:#c9a15a}
+.A p{color:#bdb09a;max-width:420px;font-size:15px}
+.A .cta{margin-top:20px;display:flex;gap:10px}
+.A .cta span{padding:11px 18px;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.A .c1{background:#c9a15a;color:#14110e}.A .c2{border:1px solid #6b5a3a}
+.A .ph{color:#c9a15a;margin:0;height:100%;min-height:300px;border-color:#c9a15a66}
+.A .strip{display:flex;border-top:1px solid #3a3025;font-size:13px}
+.A .strip div{flex:1;padding:14px 20px;border-right:1px solid #3a3025}.A .strip b{display:block;font:400 22px Georgia,serif;color:#c9a15a}
+/* B: light ethnic */
+.B{background:#f4ecdc;color:#2a1f18}
+.B nav{display:flex;align-items:center;gap:20px;padding:14px 28px;font-size:14px;border-bottom:1px solid #d9c9a8}
+.B nav .sp{flex:1}.B .btn{background:#9c2b1e;color:#fff;padding:9px 16px;border-radius:2px}
+.B .orn{height:14px;background:repeating-linear-gradient(90deg,#9c2b1e 0 14px,#f4ecdc 14px 16px,#1f5c63 16px 30px,#f4ecdc 30px 32px)}
+.B .hero{padding:34px 28px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.B h3{font:700 40px/1.05 "Playfair Display",Georgia,serif;margin-bottom:12px}
+.B h3 em{color:#9c2b1e;font-style:normal}
+.B p{font-size:15px;color:#5a4a3c;max-width:420px}
+.B .cta{margin-top:18px;display:flex;gap:10px}.B .cta span{padding:11px 18px;font-size:14px}
+.B .c1{background:#9c2b1e;color:#fff}.B .c2{border:1px solid #2a1f18}
+.B .ph{height:280px;border-radius:120px 120px 6px 6px;color:#7a5b3a}
+.B .strip{display:flex;gap:0;background:#1f5c63;color:#f4ecdc;font-size:13px}.B .strip div{flex:1;padding:14px 20px}.B .strip b{display:block;font:700 20px Georgia,serif}
+/* C: editorial */
+.C{background:#fff;color:#111}
+.C nav{display:flex;align-items:center;gap:22px;padding:16px 28px;font-size:13px;position:absolute;left:0;right:0;z-index:2;color:#fff}
+.C nav .sp{flex:1}
+.C .wrap{position:relative}
+.C .ph{height:400px;background-color:#2b2b2b;color:#ddd;border:0;align-items:flex-start;padding-top:70px}
+.C .cap{position:absolute;left:28px;bottom:28px;color:#fff;max-width:520px;text-shadow:0 1px 12px #0008}
+.C h3{font:800 54px/.95 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em;margin-bottom:10px}
+.C .cap span{display:inline-block;margin-top:14px;background:#fff;color:#111;padding:11px 18px;font-size:13px;font-weight:700;text-shadow:none}
+.C .strip{display:flex;font-size:13px;border-top:1px solid #ddd}.C .strip div{flex:1;padding:14px 20px;border-right:1px solid #ddd}.C .strip b{display:block;font-size:22px;color:#b4312a}
+/* phone content */
+.phone .scr{height:560px;overflow:hidden;display:flex;flex-direction:column;font-size:12px}
+.phone .top{display:flex;align-items:center;justify-content:space-between;padding:10px 14px}
+.phone .burger{width:20px;height:2px;box-shadow:0 6px currentColor,0 -6px currentColor;background:currentColor}
+.phone h4{font:400 28px/1.05 Georgia,serif;margin:0 14px 8px}
+.phone .pp{margin:0 14px 12px;opacity:.8}
+.phone .b{margin:0 14px;padding:11px;text-align:center;font-weight:600}
+.phone .grow{flex:1;margin:12px 14px 0}
+.phone .dock{display:flex;border-top:1px solid #8884;margin-top:10px}.phone .dock span{flex:1;text-align:center;padding:11px 0;font-size:11px;font-weight:600}
+@media(max-width:720px){.A .hero,.B .hero{grid-template-columns:1fr}.A h3{font-size:34px}.B h3{font-size:30px}.C h3{font-size:34px}.desk{flex-basis:100%}}
+</style></head><body>
+
+<h1>Алтын Кумара — наброски на утверждение</h1>
+<p class="lead">Три направления дизайна. Это схемы расположения: никаких сгенерированных или случайных картинок. Штриховые блоки — места под <b>ваши реальные фото</b> и <b>оригинальный логотип</b>. Выберите направление (или смесь), и после получения логотипа, фото и меню я соберу готовый сайт.</p>
+<div class="note"><b>Важно:</b> логотип и фото я получить не смог — Facebook/Instagram показывают только страницу входа, 2ГИС и Tripadvisor блокируют автодоступ. Поэтому цвета ниже предварительные: после получения логотипа подгоню палитру точно под него. Часы работы, цены и точный телефон — тоже нужны от вас (на сайте сейчас +996 706 255 258, на Tripadvisor +996 556 255 258). Подробно: <code>RESEARCH.md</code>.</div>
+
+<section class="opt">
+<h2>A · «Угли и латунь» — тёмный, дорогой вечерний</h2>
+<p>Огонь мангала как главный образ. Тёмный тёплый фон, латунное золото (отсыл к «Алтын» — «золото»), крупная антиква. Лучше всего подчёркивает шашлык на углях и вечернюю атмосферу.</p>
+<div class="swatches"><i style="background:#14110e"></i><i style="background:#efe6d4"></i><i style="background:#c9a15a"></i><i style="background:#6b5a3a"></i></div>
+<div class="row">
+ <div class="desk A">
+  <nav><span class="logo" style="width:40px;height:40px;color:#c9a15a">ЛОГО</span><span>Меню</span><span>О нас</span><span>Галерея</span><span>Контакты</span><span class="sp"></span><span>RU · EN · 中文 · КЫР</span><span class="btn">Забронировать</span></nav>
+  <div class="hero"><div class="tx"><div class="eye">Каракол · ул. Пржевальского, 105а</div><h3>Шашлык на <em>живых углях</em></h3><p>Ресторан в центре Каракола. Шашлык, бешбармак, куырдак — кухня Кыргызстана и Европы.</p><div class="cta"><span class="c1">Забронировать</span><span class="c2">Смотреть меню</span></div></div>
+  <div class="ph">ФОТО: мангал с огнём / шашлык крупным планом<br>(ваше реальное фото)</div></div>
+  <div class="strip"><div><b>4,9</b>2ГИС</div><div><b>№3 из 48</b>Tripadvisor, Каракол</div><div><b>Часы</b>— нужны от вас</div></div>
+ </div>
+ <div class="phone A"><div class="scr"><div class="top"><span class="logo" style="width:34px;height:34px;color:#c9a15a">ЛОГО</span><span class="burger"></span></div><div class="ph" style="height:210px;margin:0 14px 12px;color:#c9a15a">ФОТО: огонь / блюдо</div><h4>Шашлык на <em style="color:#c9a15a">живых углях</em></h4><p class="pp">Каракол, Пржевальского 105а</p><div class="b" style="background:#c9a15a;color:#14110e">Забронировать</div><div class="b" style="border:1px solid #6b5a3a;margin-top:8px">Позвонить</div><div class="grow"></div><div class="dock"><span>Меню</span><span>Фото</span><span>Как найти</span></div></div></div>
+</div></section>
+
+<section class="opt">
+<h2>B · «Кошма и бирюза» — светлый, с кыргызской орнаментикой</h2>
+<p>Тёплая бумага, красный и бирюзовый из традиционных кыргызских тканей, орнаментальная лента. Ближе к национальной кухне и семейным визитам; смотрится дорого при хороших фото зала и веранды.</p>
+<div class="swatches"><i style="background:#f4ecdc"></i><i style="background:#9c2b1e"></i><i style="background:#1f5c63"></i><i style="background:#2a1f18"></i></div>
+<div class="row">
+ <div class="desk B">
+  <nav><span class="logo" style="width:40px;height:40px;color:#9c2b1e">ЛОГО</span><span>Меню</span><span>О нас</span><span>Галерея</span><span>Контакты</span><span class="sp"></span><span>RU · EN · 中文</span><span class="btn">Забронировать</span></nav>
+  <div class="orn"></div>
+  <div class="hero"><div><h3>Вкус <em>Иссык-Куля</em> за одним столом</h3><p>Шашлык, бешбармак, куырдак и домашние салаты. Просторный зал, для семьи и компаний.</p><div class="cta"><span class="c1">Забронировать</span><span class="c2">Меню</span></div></div><div class="ph">ФОТО: стол с блюдами / зал<br>(ваше реальное фото)</div></div>
+  <div class="strip"><div><b>4,9 · 2ГИС</b>6000+ оценок</div><div><b>№3 из 48</b>Tripadvisor</div><div><b>Пржевальского, 105а</b>Каракол</div></div>
+ </div>
+ <div class="phone B"><div class="scr"><div class="top"><span class="logo" style="width:34px;height:34px;color:#9c2b1e">ЛОГО</span><span class="burger"></span></div><div class="orn" style="height:8px"></div><div class="ph" style="height:200px;margin:12px 14px;border-radius:90px 90px 6px 6px;color:#7a5b3a">ФОТО: блюда / зал</div><h4 style="font-weight:700">Вкус <em style="color:#9c2b1e;font-style:normal">Иссык-Куля</em></h4><p class="pp">Шашлык, бешбармак, куырдак</p><div class="b" style="background:#9c2b1e;color:#fff">Забронировать</div><div class="grow"></div><div class="dock"><span>Меню</span><span>Фото</span><span>Как найти</span></div></div></div>
+</div></section>
+
+<section class="opt">
+<h2>C · «Журнал» — крупное фото и чистая типографика</h2>
+<p>Весь первый экран — одно большое реальное фото (видео-петля огня — по желанию), белый фон, мощный гротеск. Самый современный и «дорогой» вид, но сильнее всего зависит от качества ваших съёмок.</p>
+<div class="swatches"><i style="background:#fff"></i><i style="background:#111"></i><i style="background:#b4312a"></i><i style="background:#2b2b2b"></i></div>
+<div class="row">
+ <div class="desk C"><div class="wrap">
+  <nav><b>ЛОГО</b><span>Меню</span><span>О нас</span><span>Галерея</span><span>Контакты</span><span class="sp"></span><span>RU · EN · 中文</span></nav>
+  <div class="ph">ФОТО НА ВЕСЬ ЭКРАН: шашлык на мангале (ваше реальное фото)</div>
+  <div class="cap"><h3>Огонь. Мясо. Каракол.</h3><div>Пржевальского, 105а · шашлык, бешбармак, куырдак</div><span>Забронировать стол</span></div></div>
+  <div class="strip"><div><b>4,9</b>2ГИС</div><div><b>№3 из 48</b>Tripadvisor</div><div><b>Часы</b>— нужны от вас</div></div>
+ </div>
+ <div class="phone C"><div class="scr" style="position:relative"><div class="ph" style="height:100%;background-color:#2b2b2b;color:#ddd;border:0">ФОТО НА ВЕСЬ ЭКРАН</div><div style="position:absolute;left:14px;right:14px;bottom:16px;color:#fff"><div style="font:800 30px/.95 Arial;letter-spacing:-.03em;margin-bottom:12px">Огонь.<br>Мясо.<br>Каракол.</div><div style="background:#fff;color:#111;padding:11px;text-align:center;font-weight:700">Забронировать стол</div></div></div></div>
+</div></section>
+
+<section class="opt">
+<h2>Общее для всех направлений (структура сайта)</h2>
+<div class="sections">
+<p><b>1. Главная:</b> герой с брони/звонком · цифры (рейтинги из 2ГИС/Tripadvisor со ссылкой на источник) · «Что заказать» (только блюда, подтверждённые отзывами: шашлык из баранины, бешбармак, куырдак, чучук-казы, маты) · зал/веранда · отзывы реальных гостей с указанием источника · как найти.<br>
+<b>2. Меню:</b> категории, цены — только после получения актуального меню от вас.<br>
+<b>3. Галерея:</b> только ваши реальные фото, лёгкая загрузка (WebP, lazy).<br>
+<b>4. Контакты:</b> адрес, карта, часы, телефон, WhatsApp, кнопка «Построить маршрут» (2ГИС/Google/Яндекс).<br>
+<b>5. Технически:</b> адаптив 360 → 2560 px, 7 языков (RU/EN/ZH/KY/KO/DE/TR — есть уже; тексты проверит носитель), schema.org Restaurant, быстрая загрузка, быстрая бронь по звонку/WhatsApp одним касанием, «закреплённая» кнопка брони на мобильном.<br>
+<b>6. Логотип:</b> оригинал в шапке, фавикон и превью для соцсетей — строго из вашего файла, ничего не перерисовываю.</p>
+</div></section>
+</body></html>
